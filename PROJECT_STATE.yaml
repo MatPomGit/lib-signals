@@ -4,16 +4,17 @@ repository_type: lib
 component_id: lib-sig
 programme: research-autopilot
 owner: MatPomGit
-updated: 2026-11-22
+updated: 2026-12-09
 lifecycle: development
-evidence_status: spectral_ci_112_pass_9778045_before_evidence_refresh
+evidence_status: packaging_offline_consumer_candidate_ci_pending
 device_validation_status: not_run
 pages_status: not_configured
 release_status: not_released
-source_version: 0.1.0
-next_action: independent_r2_review_pr_4_after_exact_sha_ci
+source_version: 0.1.1
+next_action: exact_sha_ci_and_independent_r2_review
 blockers:
-  - independent_pr_4_review_pending
-  - license_undecided
-  - packaging_clean_install_not_run
+  - exact_sha_ci_pending
+  - independent_r2_review_pending
+  - license_and_dependency_review_pending
+  - packaging_clean_install_not_verified
   - real_environment_e2e_not_run

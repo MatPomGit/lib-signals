@@ -1,6 +1,6 @@
 # Runbook uruchomienia i wydania biblioteki
 
-**Stan: NOT_CONFIGURED.** Szablon nie ma produkcyjnego runtime, pakietu ani aktywnego wsparcia.
+**Stan: NOT_CONFIGURED.** Kandydat pakietu lokalnego ma manifest PEP 517; produkcyjny runtime i wsparcie pozostają nieskonfigurowane.
 
 Po pierwszej implementacji zapisz zweryfikowane polecenia budowania, instalacji w czystym środowisku, testów API, diagnostyki, rollbacku i odtwarzania wersji. Opisz SHA źródeł, narzędzia, lockfile, hash wynikowego artefaktu i uprawnienia. Bez sekretów, prywatnych logów i rzeczywistych danych osób badanych.
 

@@ -1,6 +1,6 @@
 # Kontrakt API Signal: core, FIR i analiza widmowa
 
-**Status: IMPLEMENTED (EXPERIMENTAL), bez wydania.** `core` i `filters` są scalone do `main`; `spectral` jest implementowany w PR #4 i podlega osobnej recenzji R2.
+**Status: IMPLEMENTED (EXPERIMENTAL), bez wydania.** `core` i `filters` są scalone do `main`; `spectral` został scalony w PR #4.
 
 | Typ/funkcja | Obecne pola lub semantyka | Status |
 | --- | --- | --- |
@@ -26,7 +26,7 @@ Każdy wynik dołącza `TransformProvenance` do `SignalBlock.provenance`, nie na
 
 Znaczniki czasu podlegają zaokrągleniom IEEE-754. Zachowanie zgodności oznacza zgodność numeryczną z `block.timestamp_at(i+K-1)` w tolerancji zmiennoprzecinkowej, **nie** identyczność bitową.
 
-FIR z bezpośrednim splotem jest przeznaczony do krótkich filtrów i syntetycznej walidacji, a nie produkcyjnego przetwarzania długich strumieni. Brak clean-install, zweryfikowanej licencji, benchmarków i E2E; `release_status: not_released`.
+FIR z bezpośrednim splotem jest przeznaczony do krótkich filtrów i syntetycznej walidacji, a nie produkcyjnego przetwarzania długich strumieni. Clean-install i audyt dystrybucji oczekują dowodu; benchmarki i E2E pozostają otwarte; `release_status: not_released`.
 
 ## Kontrakt widmowy (PR #4)
 

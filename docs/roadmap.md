@@ -18,10 +18,12 @@ D2 został scalony; D3 jest scalony; test czystej instalacji pakietu i integracj
 
 Identyfikator GitHub: `lib-signals`; moduł Pythona: `lib_sig`. `app-eeg-neurolyze` nie deklaruje tej zależności w badanym manifeście.
 
-### Następny pakiet prac
+### Bieżący pakiet prac (kandydat 0.1.1)
 
 Ograniczyć pierwszy odbiór do metadanych jednostek, osi czasu, masek i provenance na przykładzie offline. Nie zastępować MNE, BIDS ani kwalifikacji Muse S.
 
 ### Kryterium odbioru
 
 Zapisać dokładne rewizje, polecenie i zakres faktycznie wykonanego testu. Walidacja sprzętu, zgoda na badanie i wydanie pozostają odrębnymi bramkami, jeśli dotyczą zadania.
+
+Przygotowano manifest PEP 517, syntetyczny przykład offline i test regresyjny metadanych. CI ma zweryfikować wheel/sdist, czystą instalację i API. Status: IMPLEMENTED / EXACT_SHA_CI_PENDING; dalszy rozwój D4 po weryfikacji. Brak zmian u konsumentów.

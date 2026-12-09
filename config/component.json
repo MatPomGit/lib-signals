@@ -4,12 +4,12 @@
   "type": "lib",
   "component_id": "lib-sig",
   "display_name": "Scientific Signal Processing Library",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "release_status": "development",
   "owner": "MatPomGit",
   "license_spdx": "Apache-2.0",
   "language": "Python",
-  "distribution_kind": "unselected",
+  "distribution_kind": "python",
   "package_identifier": "lib_sig",
   "source_paths": [
     "src/lib_sig"
@@ -22,8 +22,8 @@
   "consumers": [],
   "supported_platforms": [],
   "compatibility": [],
-  "repository_url": "https://github.com/MatPomGit/lib-sig",
-  "documentation_url": "https://github.com/MatPomGit/lib-sig#readme",
+  "repository_url": "https://github.com/MatPomGit/lib-signals",
+  "documentation_url": "https://github.com/MatPomGit/lib-signals#readme",
   "published_package_url": null,
   "dependency_lockfiles": []
 }
