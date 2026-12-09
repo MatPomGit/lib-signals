@@ -26,7 +26,7 @@ Każdy wynik dołącza `TransformProvenance` do `SignalBlock.provenance`, nie na
 
 Znaczniki czasu podlegają zaokrągleniom IEEE-754. Zachowanie zgodności oznacza zgodność numeryczną z `block.timestamp_at(i+K-1)` w tolerancji zmiennoprzecinkowej, **nie** identyczność bitową.
 
-FIR z bezpośrednim splotem jest przeznaczony do krótkich filtrów i syntetycznej walidacji, a nie produkcyjnego przetwarzania długich strumieni. Clean-install i audyt dystrybucji oczekują dowodu; benchmarki i E2E pozostają otwarte; `release_status: not_released`.
+FIR z bezpośrednim splotem jest przeznaczony do krótkich filtrów i syntetycznej walidacji, a nie produkcyjnego przetwarzania długich strumieni. Historyczny clean-install potwierdzono w `docs/testing.md`; odbiór rewizji E4.0 i audyt dystrybucji pozostają otwarte; benchmarki i E2E pozostają otwarte; `release_status: not_released`.
 
 ## Kontrakt widmowy (PR #4)
 

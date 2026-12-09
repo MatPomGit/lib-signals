@@ -68,6 +68,40 @@ class OfflineConsumerTests(unittest.TestCase):
         self.assertEqual(symbols, sorted(name.split(".")[-1] for name in contract["public_entrypoints"]))
         if installed:
             self.assertEqual(version, component["version"])
+            metadata_code = """
+import json
+from importlib.metadata import metadata
+m = metadata('lib-signals')
+print(json.dumps({key: m.get_all(key) or [] for key in (
+    'Requires-Dist', 'Provides-Extra', 'Requires-Python', 'License-Expression')}))
+"""
+            result = subprocess.run(
+                [sys.executable, '-I', '-c', metadata_code],
+                env=env, capture_output=True, text=True, check=True, timeout=15,
+            )
+            actual = json.loads(result.stdout)
+            requirement, = [line.strip() for line in (ROOT / 'requirements-spectral.txt').read_text().splitlines()
+                            if line.strip() and not line.lstrip().startswith('#')]
+            normalized = [value.replace(' ', '').replace("'", '"') for value in actual['Requires-Dist']]
+            self.assertEqual(normalized, [requirement + ';extra=="spectral"'])
+            self.assertEqual(actual['Provides-Extra'], ['spectral'])
+            self.assertEqual(actual['Requires-Python'], [manifest['project']['requires-python']])
+            self.assertEqual(actual['License-Expression'], [manifest['project']['license']])
+            missing_code = """
+import importlib.util
+from lib_sig import ChannelDescriptor, SignalBlock, TimeAxis, SignalValidationError, periodogram_psd
+assert importlib.util.find_spec('numpy') is None
+block = SignalBlock(((1.,), (-1.,)), (ChannelDescriptor('x', 'V'),),
+                    TimeAxis('regular', 'synthetic', start_s=0., sampling_rate_hz=2.), 'synthetic')
+try:
+    periodogram_psd(block)
+except SignalValidationError as exc:
+    assert exc.code == 'DEPENDENCY_UNAVAILABLE', exc.code
+else:
+    raise AssertionError('missing backend was not rejected')
+"""
+            subprocess.run([sys.executable, '-I', '-c', missing_code], env=env,
+                           capture_output=True, text=True, check=True, timeout=15)
 
 
 if __name__ == "__main__":

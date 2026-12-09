@@ -13,4 +13,4 @@ python -m pip install '.[spectral]'
 python -I examples/offline_signal.py
 ```
 
-Budowa wheel/sdist i instalacja z wheel są objęte kandydackim CI; wynik wymaga osobnego dowodu exact SHA. Licencja własnego kodu Apache-2.0; przegląd dystrybucji i zależności pozostaje otwarty. Brak publicznego wydania.
+Historyczny [CI #48403319126](https://github.com/MatPomGit/lib-signals/actions/runs/48403319126), job `148658677332`, SHA `8b840cbd69a541fa5f49a5cd99710e4d45972eca`: 117/117 regresji, wheel z sdist, clean-install bez NumPy, 2/2 testy odbiorcy i PSD po instalacji extra; Ubuntu/Python 3.11. Rewizja E4.0 wymaga odrębnego CI na swoim HEAD. Licencja własnego kodu Apache-2.0; przegląd dystrybucji i zależności pozostaje otwarty. Brak publicznego wydania.

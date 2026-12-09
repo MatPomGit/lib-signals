@@ -6,7 +6,7 @@ programme: research-autopilot
 owner: MatPomGit
 updated: 2026-12-09
 lifecycle: development
-evidence_status: packaging_offline_consumer_candidate_ci_pending
+evidence_status: packaging_ci_117_pass_8b840cb_e4_exact_sha_pending
 device_validation_status: not_run
 pages_status: not_configured
 release_status: not_released
@@ -16,5 +16,6 @@ blockers:
   - exact_sha_ci_pending
   - independent_r2_review_pending
   - license_and_dependency_review_pending
-  - packaging_clean_install_not_verified
+  - e4_installed_metadata_and_missing_backend_ci_pending
+  - main_gate_verification_pending
   - real_environment_e2e_not_run

@@ -2,7 +2,7 @@
 
 **Signal:** ogólna biblioteka przetwarzania próbkowanych sygnałów z aparatury badawczej, robotyki, akustyki i biosensorów.
 
-**Status: DEVELOPMENT / NOT_RELEASED.** `core` (PR #2) i `filters` (PR #3) są już scalone do `main`. PR #4 scalił eksperymentalne RFFT i jednostronną PSD. Pakiet lokalny i przykład offline są przygotowane do weryfikacji. Pozostałe moduły są planowane.
+**Status: DEVELOPMENT / NOT_RELEASED.** `core` (PR #2) i `filters` (PR #3) są już scalone do `main`. PR #4 scalił eksperymentalne RFFT i jednostronną PSD. Historyczny CI potwierdził pakiet lokalny i przykład offline; rewizja E4.0 oczekuje własnego CI. Repozytorium i dystrybucja: `lib-signals`; import: `lib_sig`; identyfikator komponentu: `lib-sig`. Pozostałe moduły są planowane.
 
 | Moduł | Zakres | Status |
 | --- | --- | --- |
