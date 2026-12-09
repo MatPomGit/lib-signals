@@ -2,7 +2,7 @@
 
 **Signal:** ogólna biblioteka przetwarzania próbkowanych sygnałów z aparatury badawczej, robotyki, akustyki i biosensorów.
 
-**Status: DEVELOPMENT / NOT_RELEASED.** `core` (PR #2) i `filters` (PR #3) są już scalone do `main`. PR #4 dodaje eksperymentalne RFFT i jednostronną PSD. Pozostałe moduły są planowane.
+**Status: DEVELOPMENT / NOT_RELEASED.** `core` (PR #2) i `filters` (PR #3) są już scalone do `main`. PR #4 scalił eksperymentalne RFFT i jednostronną PSD. Historyczny CI potwierdził pakiet lokalny i przykład offline; rewizja E4.0 oczekuje własnego CI. Repozytorium i dystrybucja: `lib-signals`; import: `lib_sig`; identyfikator komponentu: `lib-sig`. Pozostałe moduły są planowane.
 
 | Moduł | Zakres | Status |
 | --- | --- | --- |
@@ -16,7 +16,7 @@
 
 `lib-sig` nie steruje urządzeniami. Funkcje mowy/VAD/ASR/TTS należą do `lib-audio`, analiza obrazu do `lib-vis`, tracking do `lib-track`, a metadane aparatury do prywatnego `devices`.
 
-[Architektura](ARCHITECTURE.md) · [Kontrakt](docs/contracts.md) · [Testy](docs/testing.md) · [Roadmap](docs/roadmap.md). Brak licencji, pakietu dystrybucyjnego i wyników sprzętowych. Nie publikowano wydania ani Pages.
+[Architektura](ARCHITECTURE.md) · [Kontrakt](docs/contracts.md) · [Testy](docs/testing.md) · [Roadmap](docs/roadmap.md). Pakiet lokalny opisuje [instalacja](docs/installation.md). Walidacja sprzętowa, audyt dystrybucji i wydanie pozostają otwarte. Nie publikowano wydania ani Pages.
 
 ## Licencja
 

@@ -4,4 +4,4 @@
 
 SciPy 1.16.3 jest przypięte **tylko dla testów porównawczych** w `requirements-spectral-test.txt` (weryfikacja względem `scipy.signal.periodogram` i `scipy.fft.rfft`), nie jest zależnością runtime biblioteki. Welch PSD, filtry i resampling pozostają planowane. MNE, BrainFlow i inne SDK pozostają opcjonalnymi zależnościami odbiorców, nie rdzenia.
 
-Brak `pyproject.toml`, wydania i pakietu produkcyjnego. Weryfikacja licencji zależności przechodnich i hash-based lockfile: **NOT_RUN**.
+`pyproject.toml` deklaruje opcjonalny extra `spectral` z `requirements-spectral.txt`; rdzeń nie ma zależności runtime. Brak wydania produkcyjnego. Ograniczenia wersji narzędzi CI znajdują się w `requirements-ci-constraints.txt`. Pełny audyt licencji, podatności i hash-based lockfile: **NOT_RUN**.

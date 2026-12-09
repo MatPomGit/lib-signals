@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lib-signals"
+version = "0.1.1"
+description = "Domain-neutral scientific sampled-signal processing"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{name = "Mateusz Pomianek"}]
+dynamic = ["optional-dependencies"]
+
+[project.urls]
+Repository = "https://github.com/MatPomGit/lib-signals"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
+
+[tool.setuptools.dynamic.optional-dependencies]
+spectral = {file = ["requirements-spectral.txt"]}
